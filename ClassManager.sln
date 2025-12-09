@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClassManager", "ClassManager\ClassManager.csproj", "{BDF4A516-8936-4F41-AD6A-D36658C64BA0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDF4A516-8936-4F41-AD6A-D36658C64BA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDF4A516-8936-4F41-AD6A-D36658C64BA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDF4A516-8936-4F41-AD6A-D36658C64BA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDF4A516-8936-4F41-AD6A-D36658C64BA0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
